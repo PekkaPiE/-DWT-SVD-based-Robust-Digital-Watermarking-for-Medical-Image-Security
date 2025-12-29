@@ -1,0 +1,2 @@
+# -DWT-SVD-based-Robust-Digital-Watermarking-for-Medical-Image-Security
+In today's digital era, securing image data is crucial. Frequency domain analysis helps identify robust spots for embedding watermarks. The logistic map, known for its chaotic behavior, is used to encrypt watermark signals via modulation. During decryption, logistic map sequences assist in retrieving the watermark through XOR or modulation. 
